@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Learn the fundamentals of semantic HTML, accessibility, and building well-structured web pages.">
+
+    <title>Understanding Semantic HTML | DevJournal</title>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+
+        <p><strong>DevJournal</strong></p>
+
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <hr>
+
+    <!-- Main Content -->
+    <main id="home">
+
+        <!-- Blog Article -->
+        <article id="blog">
+
+            <header>
+
+                <h1>Understanding Semantic HTML: A Beginner's Guide</h1>
+
+                <p>
+                    Written by <strong>Alex Johnson</strong>
+                </p>
+
+                <p>
+                    Published on
+                    <time datetime="2026-12-29">
+                        December 29, 2026
+                    </time>
+                </p>
+
+            </header>
+
+            <!-- Introduction -->
+            <section aria-labelledby="introduction">
+
+                <h2 id="introduction">Introduction</h2>
+
+                <p>
+                    HTML stands for HyperText Markup Language.
+                    It is the foundation of every web page.
+                </p>
+
+                <p>
+                    <strong>Semantic HTML</strong> means using HTML
+                    elements according to their intended meaning.
+                </p>
+
+                <p>
+                    Instead of using generic containers everywhere,
+                    semantic HTML helps browsers, developers,
+                    and assistive technologies understand
+                    the structure of a web page.
+                </p>
+
+            </section>
+
+            <!-- Figure -->
+            <figure>
+
+                <img
+                    src="https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents/sample-website.png"
+                    alt="Example website layout showing structured page content"
+                    width="600"
+                >
+
+                <figcaption>
+                    Figure 1: An example of structured website content.
+                </figcaption>
+
+            </figure>
+
+            <!-- Semantic HTML -->
+            <section aria-labelledby="semantic-html">
+
+                <h2 id="semantic-html">What Is Semantic HTML?</h2>
+
+                <p>
+                    Semantic HTML uses meaningful elements
+                    to describe the purpose of content.
+                </p>
+
+                <p>
+                    For example, the
+                    <code>&lt;header&gt;</code>
+                    element represents introductory content,
+                    while the
+                    <code>&lt;footer&gt;</code>
+                    element represents closing information.
+                </p>
+
+                <h3>Common Semantic Elements</h3>
+
+                <ul>
+                    <li>
+                        <code>&lt;header&gt;</code>
+                        - Introductory content.
+                    </li>
+
+                    <li>
+                        <code>&lt;nav&gt;</code>
+                        - Navigation links.
+                    </li>
+
+                    <li>
+                        <code>&lt;main&gt;</code>
+                        - Main page content.
+                    </li>
+
+                    <li>
+                        <code>&lt;article&gt;</code>
+                        - Independent content.
+                    </li>
+
+                    <li>
+                        <code>&lt;section&gt;</code>
+                        - Related content grouped together.
+                    </li>
+
+                    <li>
+                        <code>&lt;footer&gt;</code>
+                        - Closing information.
+                    </li>
+                </ul>
+
+            </section>
+
+            <!-- Benefits -->
+            <section aria-labelledby="benefits">
+
+                <h2 id="benefits">Benefits of Semantic HTML</h2>
+
+                <h3>1. Better Accessibility</h3>
+
+                <p>
+                    Semantic elements help screen readers
+                    identify different sections of a page.
+                </p>
+
+                <h3>2. Better Search Engine Understanding</h3>
+
+                <p>
+                    Search engines can better understand
+                    the organization and meaning of content.
+                </p>
+
+                <h3>3. Easier Code Maintenance</h3>
+
+                <p>
+                    Meaningful HTML makes code easier
+                    for developers to read and maintain.
+                </p>
+
+                <p>
+                    <em>
+                        Remember: Good HTML starts with
+                        meaningful structure, not visual appearance.
+                    </em>
+                </p>
+
+            </section>
+
+            <!-- Code Example -->
+            <section aria-labelledby="example">
+
+                <h2 id="example">Example of Semantic HTML</h2>
+
+                <p>
+                    Consider the following basic HTML structure:
+                </p>
+
+                <pre><code>&lt;header&gt;
+    &lt;nav&gt;
+        &lt;a href="/"&gt;Home&lt;/a&gt;
+    &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h1&gt;My Blog Post&lt;/h1&gt;
+        &lt;p&gt;Welcome to my blog.&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;Copyright 2026&lt;/p&gt;
+&lt;/footer&gt;</code></pre>
+
+                <p>
+                    This structure clearly identifies
+                    the different parts of a web page.
+                </p>
+
+            </section>
+
+            <!-- Best Practices -->
+            <section aria-labelledby="best-practices">
+
+                <h2 id="best-practices">HTML Best Practices</h2>
+
+                <ol>
+                    <li>Use one main heading for the article.</li>
+
+                    <li>Follow the correct heading hierarchy.</li>
+
+                    <li>Use meaningful semantic elements.</li>
+
+                    <li>Add descriptive alternative text to images.</li>
+
+                    <li>Write descriptive text for links.</li>
+
+                    <li>Use lists for related items.</li>
+
+                    <li>Keep HTML clean and readable.</li>
+                </ol>
+
+            </section>
+
+            <!-- Quote -->
+            <section aria-labelledby="quote">
+
+                <h2 id="quote">A Helpful Reminder</h2>
+
+                <blockquote>
+                    <p>
+                        "The power of the Web is in its universality.
+                        Access by everyone regardless of disability
+                        is an essential aspect."
+                    </p>
+
+                    <footer>
+                        <cite>Tim Berners-Lee</cite>
+                    </footer>
+                </blockquote>
+
+            </section>
+
+            <!-- Resources -->
+            <section aria-labelledby="resources">
+
+                <h2 id="resources">Helpful Learning Resources</h2>
+
+                <p>
+                    Continue learning HTML using these resources:
+                </p>
+
+                <ul>
+
+                    <li>
+                        <a
+                            href="https://developer.mozilla.org/en-US/docs/Web/HTML"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            MDN HTML Documentation
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://www.w3.org/WAI/tutorials/"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            W3C Web Accessibility Tutorials
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="https://roadmap.sh/frontend"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            Frontend Developer Roadmap
+                        </a>
+                    </li>
+
+                </ul>
+
+            </section>
+
+            <!-- Conclusion -->
+            <section aria-labelledby="conclusion">
+
+                <h2 id="conclusion">Conclusion</h2>
+
+                <p>
+                    Semantic HTML is an essential skill
+                    for every web developer.
+                </p>
+
+                <p>
+                    By choosing the correct HTML elements,
+                    you can create websites that are
+                    accessible, organized, and easier to maintain.
+                </p>
+
+                <p>
+                    <strong>
+                        Start with meaningful HTML,
+                        then improve its appearance with CSS.
+                    </strong>
+                </p>
+
+            </section>
+
+        </article>
+
+    </main>
+
+    <hr>
+
+    <!-- Website Footer -->
+    <footer>
+
+        <section id="about">
+            <h2>About DevJournal</h2>
+
+            <p>
+                DevJournal shares beginner-friendly
+                tutorials about web development.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+
+            <p>
+                Email:
+                <a href="mailto:hello@example.com">
+                    hello@example.com
+                </a>
+            </p>
+        </section>
+
+        <p>
+            &copy; 2026 DevJournal. All rights reserved.
+        </p>
+
+        <p>
+            <a href="#home">Back to top of the page</a>
+        </p>
+
+    </footer>
+
+</body>
+</html>
